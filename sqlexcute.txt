@@ -1,0 +1,1 @@
+ALTER TABLE ccs ADD date_sale DATETIME default NULL;

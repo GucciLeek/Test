@@ -1,0 +1,229 @@
+.onloadclass{
+    position: absolute !important;
+    margin: 0;
+    z-index: 99;
+    background-color: black;
+    width: 100%;
+    height: 100% ;
+    display: flex;
+    background-size: 100%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.lds-dual-ring {
+    /*display: inline-block;*/
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.lds-dual-ring:after {
+    content: " ";
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 8px;
+    border-radius: 50%;
+    border: 6px solid #fff;
+    border-color: #d3fbff transparent #d3fbff transparent;
+    animation: lds-dual-ring 1.2s linear infinite;
+}
+@keyframes lds-dual-ring {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+::-webkit-scrollbar {
+    height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+    background: rgb(41 ,49 ,69);
+}
+
+::-webkit-resizer{
+    background-color: transparent;
+}
+
+::-webkit-scrollbar-corner{
+    background-color: rgb(41 ,49 ,69);
+}
+
+.text-muted{
+    color: #6c7293 !important;
+}
+
+@font-face{font-family: 'Roboto Black';}
+
+body{
+    background: #000000;
+    color: #ffffff;
+    padding: 1.875rem 1.75rem;
+    width: 100%;
+    -webkit-flex-grow: 1;
+    flex-grow: 1;
+}
+
+.card{
+    background-color: #191c24;
+    /*height: 160px;*/
+    border-radius: 10px;
+}
+/*.btn {*/
+/*    !*width: 65px;*!*/
+/*    border-radius: 5px;*/
+/*}*/
+
+.modal-content{
+    background-color: #191c24;
+}
+
+.popover-body{
+    color:#d3fbff ;
+    border: none;
+    border-top: 1px solid #d3fbff;
+    background-color: #6c757d;
+}
+.popover , .popover-header{
+    background-color: #6c757d;
+}
+.popover-arrow::after{
+    border-right-color: red;
+    top: 1px;
+    border-width: 0 0.5rem 0.5rem 0.5rem;
+}
+.table{
+    color:#d3fbff ;
+}
+.table-responsive{
+    color:#d3fbff ;
+    background-color: #191c24;
+}
+#temprefused{
+    color: #d3fbff;
+}
+#temprefused:focus{
+    outline: none;
+    color: #d3fbff;
+}
+
+.input-group-text{
+    background-color: #2a3038;
+    border: 1px solid #2a3038;
+    color: white;
+}
+
+.form-control:disabled{
+    background-color: #3a4155;
+}
+.form-control{
+    border: 1px solid #2c2e33;
+    height: calc(2.25rem + 2px);
+    font-weight: normal;
+    /*font-size: 0.875rem;*/
+    padding: 0.625rem 0.6875rem;
+    background-color: #2A3038;
+    border-radius: 5px;
+    color: #6c7293 !important;
+}
+
+.form-select{
+    border: 1px solid #2c2e33;
+    height: calc(2.25rem + 2px);
+    font-weight: normal;
+    font-size: 0.875rem;
+    background-color: #2A3038;
+    border-radius: 5px;
+    color: #6c7293 !important;
+}
+
+.form-control:focus{
+    background-color: #2A3038;
+    color: #ffffff;
+}
+
+.btncheck{
+    border: 1px solid #2c2e33;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #2A3038;
+}
+
+.btndanger{
+    border: solid 1px #dc3545;
+    background-color: #dc3545;
+    float: right;
+    font-weight: bold;
+    color:white;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.btnsuccess{
+    border: solid 1px #198754;
+    background-color: #198754;
+    float: right;
+    font-weight: bold;
+    color:white;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.btnwarning{
+    border: solid 1px #ffc107;
+    background-color: #ffc107;
+    float: right;
+    font-weight: bold;
+    color:white;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+#tabela{
+    height: 30% !important;
+}
+
+.colmessage{
+    margin-bottom: 10px;
+}
+
+.form-control:read-only{
+    background-color: #2A3038;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.labelfiles{
+    border: 1px solid #2c2e33;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #2A3038;
+    width: 100%;
+}
+
+#gerfitvalor{
+    background-color: #2a3038;
+    border: none;
+    border-right: 1px solid gray;
+}
+
+#copia{
+    background-color: #2a3038;
+    border: none;
+    color: white;
+    border-left: 1px solid gray;
+}

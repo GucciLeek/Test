@@ -1,0 +1,512 @@
+{
+  "btnloja":{
+    "title":"Texto do botão loja",
+    "role":"btnloja",
+    "text":"🛒 Menu",
+    "type":"callback",
+    "data":"loja"
+  },
+  "btnperfil":{
+    "title":"Texto do botão Perfil",
+    "role":"btnperfil",
+    "text":"💎 Seu Perfil",
+    "type":"callback",
+    "data":"menu_infos"
+  },
+  "btncomprasaldo":{
+    "title":"Texto do botão compra saldo",
+    "role":"btncomprasaldo",
+    "text":"💰 Adiciona Saldo",
+    "type":"callback",
+    "data":"purchase_saldo"
+  },
+  "btnvolta":{
+    "title":"Texto do botão volta",
+    "role":"btnvolta",
+    "text":"« volta",
+    "type":"callback",
+    "call_need":true,
+    "data":"",
+    "callbacks":[
+      {
+        "text":"Volta para o menu msg boas vindas",
+        "callback":"menu"
+      },
+      {
+        "text":"Volta para o menu de venda",
+        "callback":"loja"
+      },
+      {
+        "text":"Volta pro menu de adiciona saldo",
+        "callback":"purchase_saldo"
+      },
+      {
+        "text":"Volta para o perfil do usuario",
+        "callback":"menu_infos"
+      },
+      {
+        "text":"volta menu de cartões",
+        "callback":"ccun"
+      },
+      {
+        "text":"volta menu de cartões full",
+        "callback":"ccfull"
+      }
+    ]
+  },
+  "btncompraccunitaria":{
+    "title":"Texto do botão compra cc unitaria",
+    "role":"btncompraccunitaria",
+    "text":"💳 unitárias",
+    "type":"callback",
+    "data":"ccun"
+  },
+  "btncompramix":{
+    "title":"Texto do botão compra mix",
+    "role":"btncompramix",
+    "text":"🎲 Mix's",
+    "type":"callback",
+    "data":"ccmix"
+  },
+  "btnsearch":{
+    "title":"Texto do botão busca bin",
+    "role":"btnsearch",
+    "text":"🔎 Busca bin",
+    "type":"callback",
+    "data":"search"
+  },
+  "btnmixcomprados":{
+    "title":"Texto do botão historico de mix",
+    "role":"btnmixcomprados",
+    "text":"🎲 Histórico de mix's",
+    "type":"callback",
+    "data":"balance_historico_mix"
+  },
+  "btnescolheoutrocc": {
+    "title": "Texto do botão escolhe outro cartão",
+    "role": "btnescolheoutrocc",
+    "text": "🔄 ESCOLHE OUTRO CARTÃO",
+    "type": "callback",
+    "call_need": true,
+    "data": "",
+    "callbacks": [
+      {
+        "text": "Escolhe outro cartão cc unitaria",
+        "callback": "altercard_prox_{posstion}_true"
+      },{
+        "text": "Escolher outro cartão cc full",
+        "callback": "altercardfull_prox_{posstion}_true"
+      }
+    ]
+  },
+  "btntentenovament":{
+    "title":"Texto do botão tenta novamente",
+    "role":"btntentenovament",
+    "text":"🔄 TENTA NOVAMENTE",
+    "type":"callback",
+    "call_need":true,
+    "data":"",
+    "callbacks":[
+      {
+        "text":"tenta novamente reembolso",
+        "callback":"refund_confirmareembolso_{idcc}"
+      },
+      {
+        "text":"tenta novamente compra info",
+        "callback":"processorder_{idcard}_0"
+      },
+      {
+        "text":"tenta novamente compra info (full)",
+        "callback":"processorderfull_{idcard}_0"
+      },
+      {
+        "text":"tenta novamente compra info (modo v2)",
+        "callback":"proccessordermod2"
+      },
+      {
+        "text":"tenta novamente compra info (modo v2) full",
+        "callback":"processordersearchfull"
+      }
+    ]
+  },
+  "saldocompradoPix":{
+    "title":"Texto do botão recargas pix",
+    "role":"saldocompradoPix",
+    "text":"💠 Recargas Pix",
+    "type":"callback",
+    "data":"balance_historico_pix"
+  },
+  "ccfullbuys":{
+    "title":"Historico de cc full",
+    "role":"ccfullbuys",
+    "text":"\uD83D\uDCB3 CC FULL COMPRADAS",
+    "type":"callback",
+    "data":"balance_historico_ccfull"
+  },
+  "btnccfull":{
+    "title":"Texto do cc full",
+    "role":"btnccfull",
+    "text":"\uD83D\uDCB3 CC FULL",
+    "type":"callback",
+    "data":"ccfull"
+  },
+  "saldocompradoManual":{
+    "title":"Texto do botão Recargas manuais",
+    "role":"saldocompradoManual",
+    "text":"💵 Recargas manuais",
+    "type":"callback",
+    "data":"balance_historico_gift"
+  },
+  "btnccscompradas":{
+    "title":"Texto do botão historico de ccs",
+    "role":"btnccscompradas",
+    "text":"💳 Histórico de cc's",
+    "type":"callback",
+    "data":"balance_historico_cc"
+  },
+  "btnordernow":{
+    "title":"Texto do botão compra novamente",
+    "role":"btnordernow",
+    "text":"🔄 Compra novamente",
+    "type":"url",
+    "data":"http://t.me/botuser"
+  },
+  "reembolso":{
+    "title":"Texto do botão reembolso",
+    "role":"reembolso",
+    "text":"🔄 TROCAR CARTÃO",
+    "type":"callback",
+    "hiddenbtn":true,
+    "data":"reembolso_{id}"
+  },
+  "buscaporbanco":{
+    "title":"Texto do botão busca por banco",
+    "role":"buscaporbanco",
+    "text":"🏦 Busca por banco",
+    "type":"callback",
+    "data":"bankseach"
+  },
+  "btncomprar":{
+    "title":"Texto do botão comprar",
+    "role":"btncomprar",
+    "text":"💰Comprar",
+    "type":"callback",
+    "data":"processorder_{idcard}_0"
+  },"btncomprarccfull":{
+  "title":"botão comprar cc full",
+  "role":"btncomprarccfull",
+  "text":"\uD83D\uDED2 Comprar",
+  "type":"callback",
+  "data":"processorderfull_{idcard}_0"
+},
+  "Compatilhalink":{
+    "title":"Texto do botão Compartilhar",
+    "role":"Compatilhalink",
+    "text":"🔗 Compartilhar",
+    "type":"url",
+    "data":"https://t.me/share/url?url={userid}"
+  },
+  "btntrocapontos":{
+    "title":"Texto do botão trocar pontos",
+    "role":"btntrocapontos",
+    "text":"💵 Trocar pontos",
+    "type":"callback",
+    "data":"trocapontos_af"
+  },
+  "buscaporpais":{
+    "title":"Texto do botão busca por pais",
+    "role":"buscaporpais",
+    "text":"🌎 Busca por países",
+    "type":"callback",
+    "data":"paies"
+  },
+  "botinfo":{
+    "title":"⚙ Desenvolvimento do bot",
+    "role":"botinfo",
+    "text":"⚙ Desenvolvimento do bot",
+    "type":"callback",
+    "data":"botinfo"
+  },
+  "btnafiliado":{
+    "title":"Texto do botão afiliados",
+    "role":"btnafiliado",
+    "text":"\uD83D\uDC64 Afiliados",
+    "type":"callback",
+    "data":"afiliados"
+  },
+  "btnformpaypix":{
+    "title":"Texto do botão afiliados",
+    "role":"btnformpay",
+    "text":"\uD83D\uDCA0 Pix automático",
+    "type":"callback",
+    "data":"purchase_pix"
+  },
+  "btnformpayrmanual":{
+    "title":"Texto do botão afiliados",
+    "role":"btnformpayrmanual",
+    "text":"\uD83D\uDCB5 Recarga manual",
+    "type":"callback",
+    "data":"purchase_rmanual"
+  },
+  "btntrocapais":{
+    "title":"Texto do botão afiliados",
+    "role":"btntrocapais",
+    "text":"\uD83C\uDF0E Trocar país",
+    "type":"callback",
+    "data":"paies"
+  },
+  "trocanivelpais":{
+    "title":"Texto do botão afiliados",
+    "role":"trocanivelpais",
+    "text":"\uD83D\uDC8E Trocar nivel",
+    "type":"callback",
+    "data":"selecpais_{option}"
+  },
+  "btnresgatargift":{
+    "title":"Texto do botão afiliados",
+    "role":"btnresgatargift",
+    "text":"\uD83C\uDF81 Resgatar",
+    "type":"url",
+    "data":"http://t.me/{userbot}?start=gift_{gift}"
+  },
+  "processpostioni":{
+    "title":"Texto do botão volta",
+    "role":"processpostioni",
+    "text":"<<",
+    "type":"callback",
+    "call_need":true,
+    "data":"",
+    "callbacks":[
+      {
+        "text":"retroceder no historico de saldo comprado (gift)",
+        "callback":"balance_alterhistorico_ant_gift_0"
+      },
+      {
+        "text":"retroceder no historico de saldo comprado (pix)",
+        "callback":"balance_alterhistorico_ant_pix_0"
+      },
+      {
+        "text":"retroceder no historico de cartões",
+        "callback":"balance_alterhistorico_ant_cc_0"
+      },
+      {
+        "text":"retroceder no historico de cartões full",
+        "callback":"balance_alterhistorico_ant_ccfull_0"
+      },
+      {
+        "text":"volta na lista de ccs",
+        "callback":"altercard_ant_0_false"
+      },
+      {
+        "text":"volta na lista de ccs full",
+        "callback":"altercardfull_ant_0_false"
+      }
+    ]
+  },
+  "processpostionv":{
+    "title":"Texto do botão volta",
+    "role":"processpostionv",
+    "text":">>",
+    "type":"callback",
+    "call_need":true,
+    "data":"",
+    "callbacks":[
+      {
+        "text":"Avança no historico de saldo comprado (gift)",
+        "callback":"balance_alterhistorico_prox_gift_0"
+      },
+      {
+        "text":"Avança no historico de saldo comprado (pix)",
+        "callback":"balance_alterhistorico_prox_pix_0"
+      },
+      {
+        "text":"Avança no historico de cartões comprados",
+        "callback":"balance_alterhistorico_prox_cc_0"
+      },
+      {
+        "text":"Avança no historico de cartões full comprados",
+        "callback":"balance_alterhistorico_prox_ccfull_0"
+      },
+      {
+        "text":"Avança na lista de cartões",
+        "callback":"altercard_prox_0_false"
+      },
+      {
+        "text":"Avança na lista de cartões full",
+        "callback":"altercardfull_prox_0_false"
+      }
+    ]
+  },
+  "baixainfosuser":{
+    "title":"botão baixa historioco",
+    "role":"baixainfosuser",
+    "text":"\uD83D\uDCC4 Baixar Historico",
+    "type":"callback",
+    "call_need":true,
+    "data":"",
+    "callbacks":[
+      {
+        "text":"Baixa historico de saldo comprado (gift)",
+        "callback":"downloaduser_gift"
+      },
+      {
+        "text":"Baixa historico de saldo comprado (pix)",
+        "callback":"downloaduser_pix"
+      },
+      {
+        "text":"Baixa historico de ccs compradas",
+        "callback":"downloaduser_cc"
+      },
+      {
+        "text":"Baixa historico de ccs full compradas",
+        "callback":"downloaduser_ccfull"
+      },
+      {
+        "text":"Baixa historico de mix compradas",
+        "callback":"downloaduser_mix"
+      }
+    ]
+  },
+  "confirmaordermod2":{
+    "title":"Texto do botão afiliados",
+    "role":"confirmaordermod2",
+    "text":"✅ | Confirmar",
+    "type":"callback",
+    "data":"",
+    "call_need": true,
+    "callbacks": [
+      {
+        "text": "confimar comprar modo v2 info normal",
+        "callback": "proccessordermod2"
+      },
+      {
+        "text": "confimar comprar modo v2 info full",
+        "callback": "processordersearchfull"
+      }
+    ]
+  },
+  "cancelarordermod2":{
+    "title":"Cancelar comprar modo v2 ",
+    "role":"cancelarordermod2",
+    "text":"❌ | Cancelar",
+    "type":"callback",
+    "data":"",
+    "call_need": true,
+    "callbacks": [
+      {
+        "text": "cancelar buscar modo v2 cc normal",
+        "callback": "cancelbuscaav"
+      },
+      {
+        "text": "cancelar comprar modo v2 cc full",
+        "callback": "cancelsearchfull"
+      }
+    ]
+  },
+  "escolhebandeiraba":{
+    "title":"Texto do botão escolhe bandeira",
+    "role":"escolhebandeiraba",
+    "text":"\uD83C\uDFF3 | Bandeira",
+    "type":"callback",
+    "data":"",
+    "call_need": true,
+    "callbacks": [
+      {
+        "text": "escolhe bandeira modo v2 cc normal",
+        "callback": "findValueBuscaAv_bandeira"
+      },
+      {
+        "text": "escolhe bandeira modo v2 cc full",
+        "callback": "findValuesearchadfull_bandeira"
+      }
+    ]
+  },
+  "escolhetipo":{
+    "title":"Texto do botão escolhe o tipo modo v2",
+    "role":"escolhetipo",
+    "text":"⚜ | Tipo",
+    "type":"callback",
+    "data":"",
+    "call_need": true,
+    "callbacks": [
+      {
+        "text": "escolher o tipo da info normal",
+        "callback": "findValueBuscaAv_tipo"
+      },{
+        "text": "escolhe o tipo da info full",
+        "call": "findValuesearchadfull_tipo"
+      }
+    ]
+  },
+  "escolhebanco":{
+    "title":"Escolhe banco modo v2",
+    "role":"escolhebanco",
+    "text":"\uD83C\uDFDB | Banco",
+    "type":"callback",
+    "data":"",
+    "call_need": true,
+    "callbacks": [
+      {
+        "text": "escolhe o banco da info normal",
+        "callback": "findValueBuscaAv_banco"
+      },{
+        "text": "escolhe o banco da info full",
+        "callback": "findValuesearchadfull_banco"
+      }
+    ]
+  },
+  "escolhepais":{
+    "title":"Escolhe pais modo v2",
+    "role":"escolhepais",
+    "text":"\uD83C\uDF0D | Pais",
+    "type":"callback",
+    "data":"",
+    "call_need":  true,
+    "callbacks": [
+      {
+        "text": "escolhe pais no modo v2 info normal",
+        "callback": "findValueBuscaAv_pais"
+      },
+      {
+        "text": "escolhe pais modo v2 info full",
+        "callback": "findValuesearchadfull_pais"
+      }
+    ]
+  },
+  "selectdbuni":{
+    "title":"Texto do botão unitarias",
+    "role":"selectdbuni",
+    "text":"\uD83D\uDCB3 | cc unitarias",
+    "type":"callback",
+    "call_need":true,
+    "data":"",
+    "callbacks":[
+      {
+        "text":"Busca por bin",
+        "callback":"selectdbccunbin"
+      },
+      {
+        "text":"Busca por banco",
+        "callback":"selectdbccunbank"
+      }
+    ]
+  },
+  "selectdbfull":{
+    "title":"Texto do botão unitarias",
+    "role":"selectdbfull",
+    "text":"\uD83D\uDCB3 | cc full dados",
+    "type":"callback",
+    "call_need":true,
+    "data":"",
+    "callbacks":[
+      {
+        "text":"Busca por bin",
+        "callback":"selectdbfullbiin"
+      },
+      {
+        "text":"Busca por banco",
+        "callback":"selectdbfullbank"
+      }
+    ]
+  }
+}

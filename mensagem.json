@@ -1,0 +1,2507 @@
+{
+    "welcome": {
+        "title": "boas vindas (/start)",
+        "role": "welcome",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "type_format": "html",
+        "msg": "<b>Olá {nome} , use meus comandos abaixo para Interagir comigo !</b>",
+        "btns": [
+            [
+                {
+                    "text": "🛒 Menu",
+                    "callback_data": "loja",
+                    "role": "btnloja"
+                },
+                {
+                    "text": "💎 Seu Perfil",
+                    "callback_data": "menu_infos",
+                    "role": "btnperfil"
+                }
+            ]
+        ]
+    },
+    "msgmenuloja": {
+        "title": "Menu da loja",
+        "role": "msgmenuloja",
+        "opts": [
+            "{nome} - nome do cliente",
+            "{id} - id do cliente"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "type_format": "html",
+        "msg": "<b>Olá {nome}, Bem vindo (a) a minha loja virtual! aqui você pode compra ccs , saldo, mix e muito mais confira as opções abaixa:</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btncomprasaldo",
+                    "role": "btncomprasaldo",
+                    "text": "💰 Adiciona Saldo",
+                    "callback_data": "purchase_saldo"
+                }
+            ],
+            [
+                {
+                    "id": "btncompraccunitaria",
+                    "role": "btncompraccunitaria",
+                    "text": "💳 unitárias",
+                    "callback_data": "ccun"
+                },
+                {
+                    "id": "btnccfull",
+                    "role": "btnccfull",
+                    "text": "💳 CC FULL",
+                    "callback_data": "ccfull"
+                }
+            ],
+            [
+                {
+                    "id": "btncompramix",
+                    "role": "btncompramix",
+                    "text": "🎲 Mix's",
+                    "callback_data": "ccmix"
+                },
+                {
+                    "id": "buscaporbanco",
+                    "role": "buscaporbanco",
+                    "text": "🏦 Busca por banco",
+                    "callback_data": "bankseach"
+                }
+            ],
+            [
+                {
+                    "id": "buscaporpais",
+                    "role": "buscaporpais",
+                    "text": "🌎 Busca por países",
+                    "callback_data": "paies"
+                },
+                {
+                    "id": "btnsearch",
+                    "role": "btnsearch",
+                    "text": "🔎 Busca bin",
+                    "callback_data": "search"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu"
+                }
+            ]
+        ]
+    },
+    "formatdrop": {
+        "title": "Entrega o cartão",
+        "role": "formatdrop",
+        "new": true,
+        "opts": [
+            "{nomeuser} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{saldo} - será substituído pelo saldo atual do usuário",
+            "{time} - será substituído pelo tempo do reembolso",
+            "{cc} - será substituído pelo numero do cartão",
+            "{mes} - será substituído pelo mes do cartão",
+            "{ano} - será substituído pelo ano do cartão",
+            "{cvv} - será substituído pelo cvv do cartão",
+            "{bandeira} - será substituído pela bandeira do cartão",
+            "{banco} - será substituído pelo banco do cartão",
+            "{tipo} - será substituído pelo tipo do cartão",
+            "{nivel} - será substituído pelo nivel/level do cartão",
+            "{pais} - será substituído pelo pais do cartão",
+            "{valor} - será substituído pelo valor do cartão!",
+            "{nomecc} - será substituído pelo nome de um dados aleatorio !",
+            "{cpf} - será substituído pelo cpf de um dados aleatorio !",
+            "{dt_nasc} - será substituído pela data nasci. de um dados aleatorio"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨Detalhes do cartão</b>\n\n<b>💳 Cartão:</b> <code class='inline-code'>{cc}</code>\n<b>📆 Validade:</b> <code class='inline-code'>{mes}/{ano}</code>\n<b>🔐 Cvv: </b><code class='inline-code'>{cvv}</code>\n\n<b>🏳 Bandeira:</b> <code class='inline-code'>{bandeira}</code>\n<b>💠 Nível:</b> <code class='inline-code'>{nivel}</code>\n<b>⚜ Tipo:</b> <code class='inline-code'>{tipo}</code>\n<b>🏛 Banco: </b><code class='inline-code'>{banco}</code>\n<b>🌍 Pais:</b> <code class='inline-code'>{pais}</code>\n\n<b>👤 Dados Auxiliares:</b>\n<b>     - Nome:</b> <code class='inline-code'>{nomecc}</code>\n<b>     - Cpf:</b> <code class='inline-code'>{cpf}</code>\n<b>     - Data Nasc: </b><code class='inline-code'>{dt_nasc}</code>\n\n<b>💸 Valor:</b> <i>R$ {valor} </i>\n<b>💰 Seu saldo atual:</b> <i>R$ {saldo}</i>\n\n<u class='cdx-underline'><i>⏰ Tempo para o reembolso {time}</i></u>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnordernow",
+                    "role": "btnordernow",
+                    "text": "🔄 Compra novamente",
+                    "url": "http://t.me/botuser"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "formatdropfull": {
+        "title": "Entrega o cartão CC FULL",
+        "role": "formatdropfull",
+        "new": true,
+        "opts": [
+            "{nomeuser} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{saldo} - será substituído pelo saldo atual do usuário",
+            "{time} - será substituído pelo tempo do reembolso",
+            "{cc} - será substituído pelo numero do cartão",
+            "{mes} - será substituído pelo mes do cartão",
+            "{ano} - será substituído pelo ano do cartão",
+            "{cvv} - será substituído pelo cvv do cartão",
+            "{bandeira} - será substituído pela bandeira do cartão",
+            "{banco} - será substituído pelo banco do cartão",
+            "{tipo} - será substituído pelo tipo do cartão",
+            "{nivel} - será substituído pelo nivel/level do cartão",
+            "{pais} - será substituído pelo pais do cartão",
+            "{valor} - será substituído pelo valor do cartão!",
+            "{nome} - será substituído pelo nome de um dados aleatorio !",
+            "{cpf} - será substituído pelo cpf de um dados aleatorio !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨Detalhes do cartão</b>\n\n<b>💳 Cartão:</b> <code class='inline-code'>{cc}</code>\n<b>📆 Validade:</b> <code class='inline-code'>{mes}/{ano}</code>\n<b>🔐 Cvv: </b><code class='inline-code'>{cvv}</code>\n\n<b>🏳 Bandeira:</b> <code class='inline-code'>{bandeira}</code>\n<b>💠 Nível:</b> <code class='inline-code'>{nivel}</code>\n<b>⚜ Tipo:</b> <code class='inline-code'>{tipo}</code>\n<b>🏛 Banco: </b><code class='inline-code'>{banco}</code>\n<b>🌍 Pais:</b> <code class='inline-code'>{pais}</code>\n\n<b>👤Nome:</b>\n{nomecc}\n<b>🪪 cpf:</b>\n{cpf}\n\n<b>💸 Valor:</b> <i>R$ {valor} </i>\n<b>💰 Seu saldo atual:</b> <i>R$ {saldo}</i>\n\n<u class='cdx-underline'><i>⏰ Tempo para o reembolso {time}</i></u>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnordernow",
+                    "role": "btnordernow",
+                    "text": "🔄 Compra novamente",
+                    "url": "http://t.me/botuser"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "droprefusedfull": {
+        "title": "Entrega o cartão na troca cc full",
+        "role": "droprefusedfull",
+        "new": true,
+        "opts": [
+            "{nomeuser} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{saldo} - será substituído pelo saldo atual do usuário",
+            "{time} - será substituído pelo tempo do reembolso",
+            "{cc} - será substituído pelo numero do cartão",
+            "{mes} - será substituído pelo mes do cartão",
+            "{ano} - será substituído pelo ano do cartão",
+            "{cvv} - será substituído pelo cvv do cartão",
+            "{bandeira} - será substituído pela bandeira do cartão",
+            "{banco} - será substituído pelo banco do cartão",
+            "{tipo} - será substituído pelo tipo do cartão",
+            "{nivel} - será substituído pelo nivel/level do cartão",
+            "{pais} - será substituído pelo pais do cartão",
+            "{nomecc} - será substituído pelo nome  !",
+            "{cpf} - será substituído pelo cpf  !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨Detalhes do cartão</b>\n\n<b>💳 Cartão:</b> <code class='inline-code'>{cc}</code>\n<b>📆 Validade:</b> <code class='inline-code'>{mes}/{ano}</code>\n<b>🔐 Cvv: </b><code class='inline-code'>{cvv}</code>\n\n<b>🏳 Bandeira:</b> <code class='inline-code'>{bandeira}</code>\n<b>💠 Nível:</b> <code class='inline-code'>{nivel}</code>\n<b>⚜ Tipo:</b> <code class='inline-code'>{tipo}</code>\n<b>🏛 Banco: </b><code class='inline-code'>{banco}</code>\n<b>🌍 Pais:</b> <code class='inline-code'>{pais}</code>\n\n<b>👤Nome:</b>\n{nomecc}\n<b>🪪 cpf:</b>\n{cpf}\n \n",
+        "btns": [
+            [
+                {
+                    "id": "btnccfull",
+                    "role": "btnccfull",
+                    "text": "💳 CC FULL",
+                    "callback_data": "ccfull"
+                }
+            ],
+            [
+                {
+                    "id": "btnperfil",
+                    "role": "btnperfil",
+                    "text": "💎 Seu Perfil",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "previewcard": {
+        "title": "Preview do cartão ( antes da venda )",
+        "role": "previewcard",
+        "new": true,
+        "opts": [
+            "{id} - será substituído pelo id do usuário",
+            "{nome} - será substituído pelo nome do usuario",
+            "{saldo} - será substituído pelo saldo atual do usuário",
+            "{bin} - será substituído pelo numero do cartão",
+            "{mes} - será substituído pelo mes do cartão",
+            "{ano} - será substituído pelo ano do cartão",
+            "{cvv} - será substituído pelo cvv do cartão",
+            "{bandeira} - será substituído pela bandeira do cartão",
+            "{tipo} - será substituído pelo tipo do cartão",
+            "{nivel} - será substituído pelo nivel/level do cartão",
+            "{pais} - será substituído pelo pais do cartão",
+            "{valor} - será substituído pelo valor do cartão!",
+            "{atual} - será substituído pela a posição atual da lista !",
+            "{quantidade} - será substituído pelo quantidade de ccs !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🔎 Mostrando</b><i> {atual}</i><b> de </b><i>{quantidade}</i>\n\n<b>✨ Detalhes do cartão</b>\n<b>💳 cartão:</b> <i>{bin}</i>\n<b>📆 mes / ano:</b> <i>{mes}/{ano}</i>\n<b>🔐 cvv:</b><i> {cvv}</i>\n\n<b>🏳️ bandeira:</b> <i>{bandeira}</i>\n<b>💠 nível:</b> <i>{level}</i>\n<b>⚜ tipo: </b><i>{tipo}</i>\n<b>🏛 banco:</b> <i>{banco}</i>\n<b>🌍 pais:</b> {pais}\n\n<b>💵 Preço:</b> <i>{valor} </i>( saldo )\n<b>💰 Seu saldo:</b> <i>{saldo}</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btncomprar",
+                    "role": "btncomprar",
+                    "text": "💰Comprar",
+                    "callback_data": "processorder_{idcard}_0"
+                }
+            ],
+            [
+                {
+                    "id": "processpostioni",
+                    "role": "processpostioni",
+                    "text": "<<",
+                    "callback_data": "altercard_ant_0_false"
+                },
+                {
+                    "id": "processpostionv",
+                    "role": "processpostionv",
+                    "text": ">>",
+                    "callback_data": "altercard_prox_0_false"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccun"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "previewcardccfull": {
+        "title": "Preview do cartão FULL ( antes da venda )",
+        "role": "previewcardccfull",
+        "new": true,
+        "opts": [
+            "{id} - será substituído pelo id do usuário",
+            "{nome} - será substituído pelo nome do usuario",
+            "{saldo} - será substituído pelo saldo atual do usuário",
+            "{bin} - será substituído pelo numero do cartão",
+            "{mes} - será substituído pelo mes do cartão",
+            "{ano} - será substituído pelo ano do cartão",
+            "{cvv} - será substituído pelo cvv do cartão",
+            "{bandeira} - será substituído pela bandeira do cartão",
+            "{tipo} - será substituído pelo tipo do cartão",
+            "{nivel} - será substituído pelo nivel/level do cartão",
+            "{pais} - será substituído pelo pais do cartão",
+            "{valor} - será substituído pelo valor do cartão!",
+            "{nome} - será substituído pelo nome do cartão!",
+            "{cpf} - será substituído pelo cpf do cartão!",
+            "{atual} - será substituído pela a posição atual da lista !",
+            "{quantidade} - será substituído pelo quantidade de ccs !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🔎 Mostrando</b><i> {atual}</i><b> de </b><i>{quantidade}</i>\n\n<b>✨ Detalhes do cartão</b>\n<b>💳 cartão:</b> <i>{bin}</i>\n<b>📆 mes / ano:</b> <i>{mes}/{ano}</i>\n<b>🔐 cvv:</b><i> {cvv}</i>\n\n<b>🏳️ bandeira:</b> <i>{bandeira}</i>\n<b>💠 nível:</b> <i>{level}</i>\n<b>⚜ tipo: </b><i>{tipo}</i>\n<b>🏛 banco:</b> <i>{banco}</i>\n<b>🌍 pais:</b> {pais}\n\n<b>👤Nome:</b>\n{nomecc}\n<b>🪪 cpf:</b>\n{cpf}\n\n<b>💵 Preço:</b> <i>{valor} </i>( saldo )\n<b>💰 Seu saldo:</b> <i>{saldo}</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btncomprarccfull",
+                    "role": "btncomprarccfull",
+                    "text": "🛒 Comprar",
+                    "callback_data": "processorderfull_{idcard}_0"
+                }
+            ],
+            [
+                {
+                    "id": "processpostioni",
+                    "role": "processpostioni",
+                    "text": "<<",
+                    "callback_data": "altercardfull_ant_0_false"
+                },
+                {
+                    "id": "processpostionv",
+                    "role": "processpostionv",
+                    "text": ">>",
+                    "callback_data": "altercardfull_prox_0_false"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccfull"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "processbin": {
+        "title": "Mensagem buscando bin",
+        "role": "processbin",
+        "new": true,
+        "useBtns": false,
+        "opts": [
+            "{bin} - sera substituido pela bin buscada",
+            "{id} - sera substituido pelo id do cliente",
+            "{nome} - sera substituido pelo nome do cliente"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🔎 | Aguarde estou buscando  <i>{bin}</i> no banco de dados</b>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "newgiftgerado": {
+        "title": "novo gift gerado",
+        "role": "newgiftgerado",
+        "new": true,
+        "opts": [
+            "{gift} - sera substituido pela codigo do gift",
+            "{valor} - sera substituido pelo valor do gif",
+            "{userbot} - sera substituido pelo user do bot"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🏷 GIFT GERADO!</b>\n\n<b>🏷GIFT :</b> <code class='inline-code'>/resgata {gift}</code>\n<b>💰VALOR:</b> <i>R$ {valor}</i>\n<b>📥 RESGATE:</b> <i>{userbot}</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnresgatargift",
+                    "role": "btnresgatargift",
+                    "text": "🎁 Resgatar",
+                    "url": "http://t.me/{userbot}?start=gift_{gift}"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "semccbank": {
+        "title": "Mensagem sem cartão com o banco x",
+        "role": "semccbank",
+        "new": true,
+        "opts": [
+            "{banco} - sera substituido pelo banco buscado",
+            "{id} - sera substituido pelo id do cliente",
+            "{nome} - sera substituido pelo nome do cliente"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | Desculpe , mas não há nenhum cartão com este banco <i><u class='cdx-underline'>{banco}</u></i> !</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btncompraccunitaria",
+                    "role": "btncompraccunitaria",
+                    "text": "💳 unitárias",
+                    "callback_data": "ccun"
+                }
+            ],
+            [
+                {
+                    "id": "btnccfull",
+                    "role": "btnccfull",
+                    "text": "💳 CC FULL",
+                    "callback_data": "ccfull"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "menupaises": {
+        "title": "Menu busca por pais",
+        "role": "menupaises",
+        "new": true,
+        "opts": [
+            "{total} - sera substituido pelo total de cartões",
+            "{id} - sera substituido pelo id do cliente",
+            "{nome} - sera substituido pelo nome do cliente"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✅ | </b><code class='inline-code'>{total}</code> <b>Cartões disponíveis</b>\n\n<i>✨Escolha um pais que deseja ver os cartões</i>\n\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "paisselectbandeira": {
+        "title": "Menu seleciona bandeira pais",
+        "role": "paisselectbandeira",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do cliente",
+            "{nome} - sera substituido pelo nome do cliente",
+            "{nivel} - sera substituido pelo nivel escolhido",
+            "{pais} - sera substituido pelo pais escolhido"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🌎Pais: </b><i>{pais}</i>\n<b>✅nivel:</b> <i>{nivel}</i>\n<b>💳 Escolha a bandeira:</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "trocanivelpais",
+                    "role": "trocanivelpais",
+                    "text": "💎 Trocar nivel",
+                    "callback_data": "selecpais_{option}"
+                },
+                {
+                    "id": "btntrocapais",
+                    "role": "btntrocapais",
+                    "text": "🌎 Trocar país",
+                    "callback_data": "paies"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "cardProcessed": {
+        "title": "Cartão ja vendido ou sendo processado",
+        "role": "cardProcessed",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do cliente",
+            "{nome} - sera substituido pelo nome do cliente"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "❌ <b>|</b> Cartão já vendido ou sendo processado em outra venda ! , por favor escolha outro.\n",
+        "btns": [
+            [
+                {
+                    "id": "processpostioni",
+                    "role": "processpostioni",
+                    "text": "<<",
+                    "callback_data": "altercard_ant_0_false"
+                },
+                {
+                    "id": "processpostionv",
+                    "role": "processpostionv",
+                    "text": ">>",
+                    "callback_data": "altercard_prox_0_false"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccun"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "cardProcessedfull": {
+        "title": "Cartão ja vendido ou sendo processado FULL",
+        "role": "cardProcessedfull",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do cliente",
+            "{nome} - sera substituido pelo nome do cliente"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "❌ <b>|</b> Cartão já vendido ou sendo processado em outra venda ! , por favor escolha outro.\n",
+        "btns": [
+            [
+                {
+                    "id": "processpostioni",
+                    "role": "processpostioni",
+                    "text": "<<",
+                    "callback_data": "altercardfull_ant_0_false"
+                },
+                {
+                    "id": "processpostionv",
+                    "role": "processpostionv",
+                    "text": ">>",
+                    "callback_data": "altercardfull_prox_0_false"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccfull"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "cardsale": {
+        "title": "Cartão ja vendido",
+        "role": "cardsale",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do cliente",
+            "{nome} - sera substituido pelo nome do cliente"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "❌ <b>|</b> Cartão já vendido.\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccun"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "PixOff": {
+        "title": "Sistema de pix off",
+        "role": "PixOff",
+        "new": true,
+        "type_format": "html",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "❌ <b>|</b> <i>Sistema de pagamentos via pix, está off no momento!</i>",
+        "btns": []
+    },
+    "processcard": {
+        "title": "Processando compra",
+        "role": "processcard",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do cliente",
+            "{nome} - sera substituido pelo nome do cliente"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🔄 Por favor aguarde , estou realizando a compra !</b>\n",
+        "btns": [],
+        "useBtns": false,
+        "type_format": "html"
+    },
+    "estoqueccempty": {
+        "title": "Sem cartões em estoque",
+        "role": "estoqueccempty",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>Ops, estou sem estoque de cc's no momento, duvidas chame o vendedor</b>",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "estoquemixemptyt": {
+        "title": "Sem mixs em estoque",
+        "role": "estoquemixemptyt",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ Ops, estou sem estoque de mix's no momento, duvidas procure o suporte do bot.</b>",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "textescolhebandeira": {
+        "title": "Texto escolhe bandeira",
+        "role": "textescolhebandeira",
+        "new": true,
+        "useBtns": false,
+        "opts": [
+            "{level} - sera substituido pelo level escolhido !",
+            "{id} - sera substituido pelo id do usuario !",
+            "{nome} - sera substituido pelo nome do usuario !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨ Escolha uma bandeira para continuar</b>\n\n<b>💎Nível escolhido:</b> <i>{level}</i>\n\n<b><u class='cdx-underline'>💳 Escolha um bandeira:</u></b>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "pixExemplo": {
+        "title": "Recarga via pix",
+        "role": "pixExemplo",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do usuario !",
+            "{nome} - sera substituido pelo nome do usuario !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨ Adição de saldo via pix</b>\n\n<i>tornou-se mas fácil! agora os seus pagamentos serão processados de forma automática pelo bot. 😜</i>\n\n<b>para cria uma transação pelo bot use:</b>\n <code class='inline-code'>/pix valor</code>\n\n<b>exemplo:</b> <code class='inline-code'>/pix 20</code>\n\n<i>✅ o seu saldo estará disponível em até 30 minutos após o pagamento!</i>\n\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "purchase_saldo"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "pixgeradoPag": {
+        "title": "pix gerando com successo (pag)",
+        "role": "pixgeradoPag",
+        "new": true,
+        "useBtns": false,
+        "opts": [
+            "{qrcode} - copia cola!",
+            "{valor} - valor da compra!",
+            "{idtransacao} - id da transação"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✅ Sua transação foi criada!</b>\n\n<b>📔 código cópia e cola:</b>\n<code class='inline-code'>{qrcode}</code>\n\n<i><u class='cdx-underline'>✨ Dica: para copia o código basta clica encima dele 😉</u></i>\n\n<b>💰Valor:</b> <i>R$ {valor}</i>\n\n<b>🆔 Id transação: </b><code class='inline-code'>{idtransacao}</code>\n\n<b>⏰ A TRANSAÇÃO EXPIRA EM 30 MINUTOS!</b>\n\n<i>⚠️ ALGUMAS TRANSAÇÃO TERAM UMA TAXA DE 00 A 99 CENTAVOS (importante para identifica seu pagamento!) !</i>\n\n<u class='cdx-underline'><i>❌ CASO VOCÊ REALIZE O PAGAMENTO E NÃO RECEBE SEU SALDO CHAME O SUPORTE!</i></u>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "pixgerando": {
+        "title": "pix gerando com successo",
+        "role": "pixgerando",
+        "useBtns": false,
+        "new": true,
+        "opts": [
+            "{qrcode} - copia cola!",
+            "{valor} - valor da compra!",
+            "{idtransacao} - id da transação"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✅ Sua transação foi criada!</b>\n\n<b>📔 Código cópia e cola:</b>\n<code class='inline-code'>{qrcode}</code>\n\n<b><i>✨ Dica: para copia o código basta clica encima dele 😉</i></b>\n\n<b>💰valor: </b><i>R$ {valor}</i>\n\n<b>🆔 Id transação:</b><code class='inline-code'><b> </b>{idtransacao}</code>\n\n<b>⏰ A transação expira em 30 minutos!</b>\n\n<b>❌ Caso você realize o pagamento e não recebe seu saldo chame o suporte!</b>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "buscaavancada": {
+        "title": "Busca avançada",
+        "role": "buscaavancada",
+        "new": true,
+        "opts": [
+            "{valor} - valor dos cartões (nivel)!",
+            "{saldo} - saldo do usuario!",
+            "{nivel} - nivel escolhido",
+            "{bandeira} - bandeira escolhida",
+            "{tipo} - tipo escolhido",
+            "{banco} - banco escolhido",
+            "{pais} - pais escolhido",
+            "{total} -  total de cartões com essa configuração"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>💳 | Compra cc unitária</b>\n\n<i>⚠ | Ao clica em confirmar você ficará impossibilitado de realizar outra compra de cartão !, até que está compra seja finalizada !</i>\n\n<b>ℹ | O bot irá buscar por um cartão live com os dados escolhidos</b>\n\n<i>🛍 | Para comprar um cartão com maior precisam de informações utilize a busca de bin , banco ou país !</i>\n\n<b>💎 Nível Escolhido:</b> <code class='inline-code'>{nivel}</code>\n<b>🏳️ Bandeira:</b> <code class='inline-code'>{bandeira}</code>\n<b>⚜️ Tipo:</b> <code class='inline-code'>{tipo}</code>\n<b>🏛 Banco:</b> <code class='inline-code'>{banco}</code>\n<b>🌍 Pais:</b> <code class='inline-code'>{pais}</code>\n\n<b>💵 Valor:</b> <i>R$ {valor}</i>\n<b>💰 Seu saldo:</b> <i>R$ {saldo}</i>\n💳 <b>Cartões encontrados: </b><i>{total}</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "confirmaordermod2",
+                    "role": "confirmaordermod2",
+                    "text": "✅ | Confirmar",
+                    "callback_data": "proccessordermod2"
+                }
+            ],
+            [
+                {
+                    "id": "escolhebandeiraba",
+                    "role": "escolhebandeiraba",
+                    "text": "🏳 | Bandeira",
+                    "callback_data": "findValueBuscaAv_bandeira"
+                },
+                {
+                    "id": "escolhetipo",
+                    "role": "escolhetipo",
+                    "text": "⚜ | Tipo",
+                    "callback_data": "findValueBuscaAv_tipo"
+                }
+            ],
+            [
+                {
+                    "id": "escolhebanco",
+                    "role": "escolhebanco",
+                    "text": "🏛 | Banco",
+                    "callback_data": "findValueBuscaAv_banco"
+                },
+                {
+                    "id": "escolhepais",
+                    "role": "escolhepais",
+                    "text": "🌍 | Pais",
+                    "callback_data": "findValueBuscaAv_pais"
+                }
+            ],
+            [
+                {
+                    "id": "cancelarordermod2",
+                    "role": "cancelarordermod2",
+                    "text": "❌ | Cancelar",
+                    "callback_data": "cancelbuscaav"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "searchadfull": {
+        "title": "Busca avançada (full)",
+        "role": "searchadfull",
+        "new": true,
+        "opts": [
+            "{valor} - valor dos cartões (nivel)!",
+            "{saldo} - saldo do usuario!",
+            "{nivel} - nivel escolhido",
+            "{bandeira} - bandeira escolhida",
+            "{tipo} - tipo escolhido",
+            "{banco} - banco escolhido",
+            "{pais} - pais escolhido",
+            "{total} -  total de cartões com essa configuração"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>💳 | Compra cc unitária</b>\n\n<i>⚠ | Ao clica em confirmar você ficará impossibilitado de realizar outra compra de cartão !, até que está compra seja finalizada !</i>\n\n<b>ℹ | O bot irá buscar por um cartão live com os dados escolhidos</b>\n\n<i>🛍 | Para comprar um cartão com maior precisam de informações utilize a busca de bin , banco ou país !</i>\n\n<b>💎 Nível Escolhido:</b> <code class='inline-code'>{nivel}</code>\n<b>🏳️ Bandeira:</b> <code class='inline-code'>{bandeira}</code>\n<b>⚜️ Tipo:</b> <code class='inline-code'>{tipo}</code>\n<b>🏛 Banco:</b> <code class='inline-code'>{banco}</code>\n<b>🌍 Pais:</b> <code class='inline-code'>{pais}</code>\n\n<b>💵 Valor:</b> <i>R$ {valor}</i>\n<b>💰 Seu saldo:</b> <i>R$ {saldo}</i>\n💳 <b>Cartões encontrados: </b><i>{total}</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "confirmaordermod2",
+                    "role": "confirmaordermod2",
+                    "text": "✅ | Confirmar",
+                    "callback_data": "processordersearchfull"
+                }
+            ],
+            [
+                {
+                    "id": "escolhebandeiraba",
+                    "role": "escolhebandeiraba",
+                    "text": "🏳 | Bandeira",
+                    "callback_data": "findValuesearchadfull_bandeira"
+                },
+                {
+                    "id": "escolhetipo",
+                    "role": "escolhetipo",
+                    "text": "⚜ | Tipo",
+                    "callback_data": "findValuesearchadfull_tipo"
+                }
+            ],
+            [
+                {
+                    "id": "escolhebanco",
+                    "role": "escolhebanco",
+                    "text": "🏛 | Banco",
+                    "callback_data": "findValuesearchadfull_banco"
+                },
+                {
+                    "id": "escolhepais",
+                    "role": "escolhepais",
+                    "text": "🌍 | Pais",
+                    "callback_data": "findValuesearchadfull_pais"
+                }
+            ],
+            [
+                {
+                    "id": "cancelarordermod2",
+                    "role": "cancelarordermod2",
+                    "text": "❌ | Cancelar",
+                    "callback_data": "cancelsearchfull"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "ErrorPegaccModov2": {
+        "title": "Erro ao acha live modo de venda v2",
+        "role": "ErrorPegaccModov2",
+        "new": true,
+        "opts": [
+            "{nome} - nome do usuario",
+            "{id} - id do usuario",
+            "{nivel} - nivel escolhido!"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ Ops, não deu pra pega seu cartão!</b>\n\n<i>⚠ Se não dê com +2 tentativas por favor avise o suporte do bot.!</i>\n\n<i>ℹ tente novamente ou escolha um outro nível !</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btntentenovament",
+                    "role": "btntentenovament",
+                    "text": "🔄 TENTA NOVAMENTE",
+                    "callback_data": "proccessordermod2"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccun"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "errobuyccfullmod2": {
+        "title": "Erro ao acha live modo de venda v2 | full",
+        "role": "errobuyccfullmod2",
+        "new": true,
+        "opts": [
+            "{nome} - nome do usuario",
+            "{id} - id do usuario",
+            "{nivel} - nivel escolhido!"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ Ops, não deu pra pega seu cartão!</b>\n\n<i>⚠ Se não dê com +2 tentativas por favor avise o suporte do bot.!</i>\n\n<i>ℹ tente novamente ou escolha um outro nível !</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btntentenovament",
+                    "role": "btntentenovament",
+                    "text": "🔄 TENTA NOVAMENTE",
+                    "callback_data": "processordersearchfull"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccfull"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "gerandopix": {
+        "title": "Gerando pix",
+        "role": "gerandopix",
+        "new": true,
+        "useBtns": false,
+        "opts": [
+            "{valor} - será substituído pelo valor !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>⚙ Aguarde estou gerando seu pagamento !</b>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "recargamanual": {
+        "title": "Recarga manual",
+        "role": "recargamanual",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do usuario !",
+            "{nome} - sera substituido pelo nome do usuario !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "Por enquanto esta msg não esta sendo usada !",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "purchase_saldo"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "infouser": {
+        "title": "Perfil do usuario",
+        "role": "infouser",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do usuario !",
+            "{nome} - sera substituido pelo nome do usuario !",
+            "{username} - sera substituido pelo username!",
+            "{admin} - sim|não !",
+            "{cadastro} - data de cadastro do usuario",
+            "{saldo} - saldo do cliente !",
+            "{pontos} - pontos do cliente!",
+            "{ccs} - numero de cartões comprados!",
+            "{mixs} - numero de mixs comprados!"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨Suas Informações</b>\n\n<b>📛 Nome:</b> <i>{nome}</i>\n<b>🌐 User:</b> <i>{username}</i>\n<b>👮‍♀️ Admin:</b> <i>{admin}</i>\n<b>⛑ Suporte:</b> <i>{suporte}</i>\n<b>🚫 Banido:</b> <i>{banido}</i>\n<b>📅 Data de cadastro:</b> <i>{cadastro}</i>\n\n<b>🆔 ID da carteira:</b> <i>{id}</i>\n<b>💰 Saldo:</b> <i>{saldo}</i>\n<b>💎 Pontos:</b> <i>{pontos}</i>\n\n<b>💳 Cartões comprados:</b> <i><code class='inline-code'>{ccs}</code></i>\n<b>🎲 Mixs comprados:</b> <code class='inline-code'>{mixs}</code>\n<b>💠 Recargas com pix's:</b> <code class='inline-code'>{pixs}</code>\n<b>💵 Recargas manuais:</b> <code class='inline-code'>{gifts}</code>\n\n<i>Para ver seu histórico completo de recargas , cartões comprados , mix´s comprados clica em um dos botões abaixo!</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "saldocompradoPix",
+                    "role": "saldocompradoPix",
+                    "text": "💠 Recargas Pix",
+                    "callback_data": "balance_historico_pix"
+                },
+                {
+                    "id": "saldocompradoManual",
+                    "role": "saldocompradoManual",
+                    "text": "💵 Recargas manuais",
+                    "callback_data": "balance_historico_gift"
+                }
+            ],
+            [
+                {
+                    "id": "btnccscompradas",
+                    "role": "btnccscompradas",
+                    "text": "💳 Histórico de cc's",
+                    "callback_data": "balance_historico_cc"
+                },
+                {
+                    "id": "btnmixcomprados",
+                    "role": "btnmixcomprados",
+                    "text": "🎲 Histórico de mix's",
+                    "callback_data": "balance_historico_mix"
+                }
+            ],
+            [
+                {
+                    "id": "btnafiliado",
+                    "role": "btnafiliado",
+                    "text": "👤 Afiliados",
+                    "callback_data": "afiliados"
+                },
+                {
+                    "id": "ccfullbuys",
+                    "role": "ccfullbuys",
+                    "text": "💳 CC FULL COMPRADAS",
+                    "callback_data": "balance_historico_ccfull"
+                }
+            ],
+            [
+                {
+                    "id": "botinfo",
+                    "role": "botinfo",
+                    "text": "⚙ Desenvolvimento do bot",
+                    "callback_data": "botinfo"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "cchistorico": {
+        "title": "Historico de cartões",
+        "role": "cchistorico",
+        "new": true,
+        "opts": [
+            "{cc} - cartão",
+            "{mes} - mes do cartão",
+            "{ano} - ano do cartão",
+            "{cvv} - cvv do cartão",
+            "{bandeira} - bandeira do cartão",
+            "{nivel} - nivel do cartão",
+            "{tipo} - tipo do cartão",
+            "{banco} - banco do cartão",
+            "{pais} - pais do cartão",
+            "{nome} - nome do cartão",
+            "{cpf} - cpf do cartão",
+            "{dt_nasc} - dt_nasc do cartão",
+            "{valor} - valor do cartão",
+            "{data} - data da compra",
+            "{hora} - hora da compra",
+            "{total} - total da lista de cartões",
+            "{atual} - posição atual da lista de cartões"
+        ],
+        "msg": "<b>🔎 Mostrando</b><i> {atual} </i><b>de</b> <i>{total}</i>\n\n<b>✨Detalhes do cartão</b>\n<b>💳 Cartão: </b><code class='inline-code'>{cc}</code>\n<b>📆 Validade: </b><code class='inline-code'>{mes}/{ano}</code>\n<b>🔐 Cvv:</b> <code class='inline-code'>{cvv}</code>\n\n<b>🏳️ Bandeira:</b> <i>{bandeira}</i>\n<b>💠 Nível:</b><i><b> </b>{nivel}</i>\n<b>⚜️ Tipo: </b><i>{tipo}</i>\n<b>🏛 Banco:</b> <i>{banco}</i>\n<b>🌍 Pais:</b> <i>{pais}</i>\n\n<b>👤 Dados auxiliarias:</b>\n    - Nome: {nome}\n    - Cpf: {cpf}\n    - Data Nasc: {dt_nasc}\n\n💸 Valor: R$<i> {valor}</i>\n📆 Comprada em<i> {data}</i> ás<i> {hora}</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "processpostioni",
+                    "role": "processpostioni",
+                    "text": "<<",
+                    "callback_data": "balance_alterhistorico_ant_cc_0"
+                },
+                {
+                    "id": "baixainfosuser",
+                    "role": "baixainfosuser",
+                    "text": "📄 Baixar Historico",
+                    "callback_data": "downloaduser_cc"
+                },
+                {
+                    "id": "processpostionv",
+                    "role": "processpostionv",
+                    "text": ">>",
+                    "callback_data": "balance_alterhistorico_prox_cc_0"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "cchistoricofull": {
+        "title": "Historico de cartões full",
+        "role": "cchistoricofull",
+        "new": true,
+        "opts": [
+            "{cc} - cartão",
+            "{mes} - mes do cartão",
+            "{ano} - ano do cartão",
+            "{cvv} - cvv do cartão",
+            "{bandeira} - bandeira do cartão",
+            "{nivel} - nivel do cartão",
+            "{tipo} - tipo do cartão",
+            "{banco} - banco do cartão",
+            "{pais} - pais do cartão",
+            "{nome} - nome do cartão",
+            "{cpf} - cpf do cartão",
+            "{valor} - valor do cartão",
+            "{data} - data da compra",
+            "{hora} - hora da compra",
+            "{total} - total da lista de cartões",
+            "{atual} - posição atual da lista de cartões"
+        ],
+        "msg": "<b>🔎 Mostrando</b><i> {atual} </i><b>de</b> <i>{total}</i>\n\n<b>✨Detalhes do cartão</b>\n<b>💳 Cartão: </b><code class='inline-code'>{cc}</code>\n<b>📆 Validade: </b><code class='inline-code'>{mes}/{ano}</code>\n<b>🔐 Cvv:</b> <code class='inline-code'>{cvv}</code>\n\n<b>🏳️ Bandeira:</b> <i>{bandeira}</i>\n<b>💠 Nível:</b><i><b> </b>{nivel}</i>\n<b>⚜️ Tipo: </b><i>{tipo}</i>\n<b>🏛 Banco:</b> <i>{banco}</i>\n<b>🌍 Pais:</b> <i>{pais}</i>\n\n<b>👤Nome:</b>\n{nomecc}\n<b>🪪 cpf:</b>\n{cpf}\n\n💸 Valor: R$<i> {valor}</i>\n📆 Comprada em<i> {data}</i> ás<i> {hora}</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "processpostioni",
+                    "role": "processpostioni",
+                    "text": "<<",
+                    "callback_data": "balance_alterhistorico_ant_ccfull_0"
+                },
+                {
+                    "id": "baixainfosuser",
+                    "role": "baixainfosuser",
+                    "text": "📄 Baixar Historico",
+                    "callback_data": "downloaduser_ccfull"
+                },
+                {
+                    "id": "processpostionv",
+                    "role": "processpostionv",
+                    "text": ">>",
+                    "callback_data": "balance_alterhistorico_prox_ccfull_0"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "dropccreembolso": {
+        "title": "Entrega novo cartão (reembolso)",
+        "role": "dropccreembolso",
+        "new": true,
+        "opts": [
+            "{cc} - cartão",
+            "{mes} - mes do cartão",
+            "{ano} - ano do cartão",
+            "{cvv} - cvv do cartão",
+            "{bandeira} - bandeira do cartão",
+            "{nivel} - nivel do cartão",
+            "{tipo} - tipo do cartão",
+            "{banco} - banco do cartão",
+            "{pais} - pais do cartão",
+            "{nome} - nome do cartão",
+            "{cpf} - cpf do cartão",
+            "{dt_nasc} - dt_nasc do cartão",
+            "{valor} - valor do cartão"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨Detalhes do cartão</b>\n\n<b>💳 Cartão:</b> <code class='inline-code'>{cc}</code>\n<b>📆 Validade:</b> <code class='inline-code'>{mes}/{ano}</code>\n<b>🔐 Cvv:</b> <code class='inline-code'>{cvv}</code>\n\n<b>🏳️ Bandeira:</b> <i>{bandeira}</i>\n<b>💠 Nível: </b><i>{nivel}</i>\n<b>⚜️ Tipo: </b><i>{tipo}</i>\n<b>🏛 Banco:</b><i> {banco}</i>\n<b>🌍 Pais:</b> <i>{pais}</i>\n\n<b>👤 Dados auxiliarias:</b>\n     <b>- Nome: </b><code class='inline-code'>{nome}</code>\n     <b>- Cpf:</b> <code class='inline-code'>{cpf}</code>\n     <b>- Data Nasc:</b> <code class='inline-code'>{dt_nasc}</code>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnperfil",
+                    "role": "btnperfil",
+                    "text": "💎 Seu Perfil",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "AutoReembolso": {
+        "title": "Escolher o reembolso",
+        "role": "AutoReembolso",
+        "useBtns": false,
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do usuario !",
+            "{nome} - sera substituido pelo nome do usuario !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>⚙ | Configuração</b>\n\n<i>Antes de prosseguimos escolha o que você deseja receber caso o cartão esteja die (reprovado)</i>\n\n<b>💰 Saldo</b>\n<i>- Você ira receber saldo referente ao valor da compra.</i>\n\n<b>💳 Cartão:</b>\n<i>- Você ira receber um cartão com a mesma bin , nível , banco do cartão comprado</i>\n\n<b>⚠ Atenção:</b> você só irá receber se o cartão der die !!!!\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "manutencao": {
+        "title": "Mensagem bot em manutencao",
+        "role": "manutencao",
+        "new": true,
+        "opts": [
+            "{id} - sera substituido pelo id do usuario !",
+            "{nome} - sera substituido pelo nome do usuario !"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "❌ | Ops a store está em manutenção!"
+    },
+    "avisotarifa": {
+        "title": "Aviso sobre a tarifa no reembolso",
+        "role": "avisotarifa",
+        "new": true,
+        "useBtns": false,
+        "opts": [
+            "{tarifa} - sera substituido pelo valor da tarifa"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>⚠ Leia com atenção</b>\n\n<b>O administrador definiu que se o resultado do reembolso for nego (cartão ainda live) será descontado </b><i>{tarifa}</i><b> do seu saldo !</b>\n\n<i>Para continua click em ACEITO ✅</i>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "processRefund": {
+        "title": "Retestando cartão",
+        "role": "processRefund",
+        "new": true,
+        "useBtns": false,
+        "opts": [
+            "{cc} - numero do cartão"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🔄 | Aguarde estou testando seu cartão!</b>\n<b>💳 | Cartão:</b> <code class='inline-code'>{cc}</code>\n<b>⏳| Este processo pode demora entre 3 a 5mins!</b>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "reembolsoConfirmadoSaldo": {
+        "title": "Reembolso confirmado (saldo)",
+        "role": "reembolsoConfirmadoSaldo",
+        "new": true,
+        "opts": [
+            "{saldo} - valor do reembolso"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | cartão reprovado !</b>\n<i>reembolso confirmado seu </i><i>{saldo}</i><i> saldo já está disponível</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btncompraccunitaria",
+                    "role": "btncompraccunitaria",
+                    "text": "💳 unitárias",
+                    "callback_data": "ccun"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "infoAfiliados": {
+        "title": "Informações do sistema de afiliados",
+        "role": "infoAfiliados",
+        "new": true,
+        "opts": [
+            "{nome} - nome do usuario",
+            "{id} - id do usuario",
+            "{valorindicacao} - valor que o usuario ira receber",
+            "{valorindicado} - valor que o amigo ira receber",
+            "{valorminimo} - valor minimo pra troca os pontos",
+            "{valorsaldo} - valor que ira receber ao atigir os pontos",
+            "{valorbonus} - valor do bonus na recarga",
+            "{link} - link de convite"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "👤 <b>|</b> sistema de afiliados\n\n<i>🤑 Ganhe bônus ao indicar a store para seus amigos !</i>\n\n👥 Cada amigo que usa seu link você irá ganhar <i>{valorindicacao}</i> de pontos,\nseu amigo ganhará <i>{valorindicado} </i>por ter usado seu link , aqui todos ganham !\n\n🎁 Quando seu amigo fizer uma recarga você ganhará <i>{valorbonus}</i> % (saldo)  do valor recarregado , este bônus pode ser na primeira ou em todas as recargas !\n\n💰 A cada <i>{valorminimo}</i> pontos você ira receber <i>{valorsaldo}</i> de saldo\n\n🔗 Seu link:<i> <code class='inline-code'>{link}</code></i>\n",
+        "btns": [
+            [
+                {
+                    "id": "Compatilhalink",
+                    "role": "Compatilhalink",
+                    "text": "🔗 Compartilhar",
+                    "url": "https://t.me/share/url?url={userid}"
+                },
+                {
+                    "id": "btntrocapontos",
+                    "role": "btntrocapontos",
+                    "text": "💵 Trocar pontos",
+                    "callback_data": "trocapontos_af"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "templateTrocaPontos": {
+        "title": "Troca os pontos",
+        "role": "templateTrocaPontos",
+        "new": true,
+        "useBtns": false,
+        "opts": [],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>💵 | Trocar pontos</b>\n\n<b>Ao clica em trocar pontos seus pontos serão convertidos em saldo na store !</b>\n\n<b>💸 Mínimo para poder trocar  </b><i>{minimo}</i><b> (pontos)</b>\n<b>💎 Seus pontos</b> <i>{pontos}</i>\n<b>💰Você irá receber</b> <i>{saldo} </i><b>de saldo</b>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "pontostrocados": {
+        "title": "Pontos trocados",
+        "role": "pontostrocados",
+        "new": true,
+        "opts": [
+            "{pontos} - pontos que o cliente trocou",
+            "{saldo} - saldo que o cliente recebeu"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>💰 Opa você acaba de trocar </b><i><u class='cdx-underline'>{pontos}</u></i><b> pontos em </b><i><u class='cdx-underline'>{saldo}</u></i><b> de saldo !</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnafiliado",
+                    "role": "btnafiliado",
+                    "text": "👤 Afiliados",
+                    "callback_data": "afiliados"
+                },
+                {
+                    "id": "btnloja",
+                    "role": "btnloja",
+                    "text": "🛒 Menu",
+                    "callback_data": "loja"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "exSeach": {
+        "title": "Exemplo de uso do /bin",
+        "role": "exSeach",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>Você pode busca por cartões em nossa base pela <i>bin</i> 🤩</b>\n\n<u class='cdx-underline'>🔥Use o comando /bin junto da bin que você quer comprar.</u>\n\n<b>💈Exemplo:</b> <code class='inline-code'>/bin 406669</code>\n\n<i>ou simplesmente mande a bin para o bot.</i>\n\n\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "exBank": {
+        "title": "Exemplo de uso do /bank",
+        "role": "exBank",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🏦 buscar por banco</b>\n\n<i>📍 caso esteja procurando por um cartão de um banco especifico , use a busca por banco 😜</i>\n\n<b>💈 exemplo de uso:</b> <code class='inline-code'>/bank banco do brasil</code>\n\n<b>bom uso ❤</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "ccseachfound": {
+        "title": "Bin não encontrada",
+        "role": "ccseachfound",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{bin} - será substituída pela bin usada no search"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | Ops , estou sem cartões com está bin <i>{bin}</i> !</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btncompraccunitaria",
+                    "role": "btncompraccunitaria",
+                    "text": "💳 unitárias",
+                    "callback_data": "ccun"
+                }
+            ],
+            [
+                {
+                    "id": "btnccfull",
+                    "role": "btnccfull",
+                    "text": "💳 CC FULL",
+                    "callback_data": "ccfull"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "cccheckdieccun": {
+        "title": "Cartão reprovado no teste",
+        "role": "cccheckdie",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | CARTÃO REPROVADO NO CHECKER !</b>\n<i><u class='cdx-underline'>ℹ️ | ESCOLHA OUTRO PARA PROSSEGUIR COM A COMPRA !</u></i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnescolheoutrocc",
+                    "role": "btnescolheoutrocc",
+                    "text": "🔄 ESCOLHE OUTRO CARTÃO",
+                    "callback_data": "altercard_prox_{posstion}_true"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "cccheckdieccfull": {
+        "title": "Cartão reprovado no teste (full)",
+        "role": "cccheckdieccfull",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | CARTÃO REPROVADO NO CHECKER !</b>\n<i><u class='cdx-underline'>ℹ️ | ESCOLHA OUTRO PARA PROSSEGUIR COM A COMPRA !</u></i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnescolheoutrocc",
+                    "role": "btnescolheoutrocc",
+                    "text": "🔄 ESCOLHE OUTRO CARTÃO",
+                    "callback_data": "altercardfull_prox_{posstion}_true"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "errorchecker": {
+        "title": "Error no checker",
+        "role": "errorchecker",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | Ocorreu um erro ao testa o cartão!</b>\n<b>ℹ | Por favor tente novamente ou escolha um cartão diferente!</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btntentenovament",
+                    "role": "btntentenovament",
+                    "text": "🔄 TENTA NOVAMENTE",
+                    "callback_data": "processorder_{idcard}_0"
+                }
+            ],
+            [
+                {
+                    "id": "btnescolheoutrocc",
+                    "role": "btnescolheoutrocc",
+                    "text": "🔄 ESCOLHE OUTRO CARTÃO",
+                    "callback_data": "altercard_prox_{posstion}_true"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "errorcheckerfull": {
+        "title": "Error no checker",
+        "role": "errorcheckerfull",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | Ocorreu um erro ao testa o cartão!</b>\n<b>ℹ | Por favor tente novamente ou escolha um cartão diferente!</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btntentenovament",
+                    "role": "btntentenovament",
+                    "text": "🔄 TENTA NOVAMENTE",
+                    "callback_data": "processorderfull_{idcard}_0"
+                }
+            ],
+            [
+                {
+                    "id": "btnescolheoutrocc",
+                    "role": "btnescolheoutrocc",
+                    "text": "🔄 ESCOLHE OUTRO CARTÃO",
+                    "callback_data": "altercardfull_prox_{posstion}_true"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "errorcheckertroca": {
+        "title": "Error no checker na troca",
+        "role": "errorcheckertroca",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | Ocorreu um erro ao testa o cartão!</b>\n<b>ℹ | Por favor tente novamente!</b>\n\n<b>⚠ Caso este erro volte a acontecer informe a um administrador ou suporte do bot.</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btntentenovament",
+                    "role": "btntentenovament",
+                    "text": "🔄 TENTA NOVAMENTE",
+                    "callback_data": "refund_confirmareembolso_{idcc}"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "semSaldo": {
+        "title": "Usuario sem saldo",
+        "role": "semSaldo",
+        "opts": [
+            ""
+        ],
+        "format": [
+            "Esta msg não possui formatação"
+        ],
+        "msg": "Você não tem saldo suficiente para realiza esta compra!"
+    },
+    "semComprascc": {
+        "title": "Sem historico de ccs compradas",
+        "role": "semComprascc",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨Seus cartões </b>\n<i><u class='cdx-underline'>Ops , você ainda não tem nenhuma cartão comprado !</u></i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "semSaldoCompra": {
+        "title": "Sem historico de saldo comprado",
+        "role": "semSaldoCompra",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨Saldo comprado</b>\n\n<u class='cdx-underline'>Ops , você ainda não tem nenhuma compra de saldo !</u>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "semMixCompra": {
+        "title": "Sem historico de mix comprado",
+        "role": "semMixCompra",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨Mix´s comprados</b>\n\n<i><u class='cdx-underline'>Ops , você ainda não tem nenhum mix comprado !</u></i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "giftnotfound": {
+        "title": "Gift não encontrado",
+        "role": "giftnotfound",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>Ops, Este gift não foi encontrado ! , tente novamente</b>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "giftusado": {
+        "title": "Gift ja usado",
+        "role": "giftusado",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>Desculpe, mas este código já foi usado!</b>\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "giftsuccess": {
+        "title": "Gift resgatado com sucesso",
+        "role": "giftsuccess",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{valor} - será substituído pelo valor do gift"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>💰Opa, O valor {valor} (saldo) foi adicionado a sua conta</b>\n<b>💎Você pode ver esta compra no seu perfil!</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnloja",
+                    "role": "btnloja",
+                    "text": "🛒 Menu",
+                    "callback_data": "loja"
+                }
+            ],
+            [
+                {
+                    "id": "btnperfil",
+                    "role": "btnperfil",
+                    "text": "💎 Seu Perfil",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "semcclevel": {
+        "title": "Sem cartão do nivel e bandeira escolhido",
+        "role": "semcclevel",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{nivel} - será substituído pelo nivel escolhido",
+            "{bandeira} - será substituído pela bandeira escolhida"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | Ops estou sem cartões com esta bandeira </b><i>{bandeira}</i><b> e nivel </b><i>{nivel}</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccun"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "semcc": {
+        "title": "Sem cartão",
+        "role": "semcc",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | Ops estou sem cartões com as informações escolhidas </b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccun"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "semccfull": {
+        "title": "Sem cartão full",
+        "role": "semccfull",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>❌ | Ops estou sem cartões com as informações escolhidas </b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "ccfull"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "newgiftnoti": {
+        "title": "Novo gift resgatado",
+        "role": "newgiftnoti",
+        "pass": true,
+        "opts": [
+            "{data} -  data do resgate",
+            "{nome} - nome do usuario",
+            "{id} -  id do usuario",
+            "{valor} - valor do gift",
+            "{gift} - gift resgatado"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "Por enquanto esta msg não esta sendo usada !\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "newcardvendido": {
+        "title": "Novo gift resgatado",
+        "role": "newcardvendido",
+        "pass": true,
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{valor} - será substituído pelo valor do cartao",
+            "{data} - será substituída pela data atual",
+            "{nivel} - será substituído pelo nivel do cartao",
+            "{ban} - será substituído pela bandeira do cartao"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "Por enquanto esta msg não esta sendo usada !\n",
+        "btns": [],
+        "type_format": "html"
+    },
+    "newpixnoti": {
+        "title": "Novo gift resgatado",
+        "role": "newpixnoti",
+        "pass": true,
+        "opts": [
+            "{data}",
+            "{nome}",
+            "{id}",
+            "{valor}"
+        ],
+        "format": [],
+        "msg": "Por enquanto esta msg não esta sendo usada !"
+    },
+    "mixvendido": {
+        "title": "Novo gift resgatado",
+        "role": "mixvendido",
+        "pass": true,
+        "opts": [],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "Por enquanto esta msg não esta sendo usada !"
+    },
+    "banned": {
+        "title": "Usuario banido",
+        "role": "banned",
+        "new": true,
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "Você está banindo de usa o bot !"
+    },
+    "menuccunitaria": {
+        "title": "Menu das unitarias",
+        "role": "menuccunitaria",
+        "new": true,
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{saldo} - será substituído pelo saldo do usuário",
+            "{ccsestoque} - será substituído pelo qtd de ccs",
+            "{table} - sera substituído pela tabela gerada pelo bot",
+            "{! :nivel - :valor !} - sera a tabela de valores!"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨ | Escolha um nível para continuar sua comprar</b>\n\n{table}\n🗂 | Há <code>{ccsestoque}</code> cartões disponíveis\n\n{: <b>:nivel</b> - <i>:valor</i> :}\n\n",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "modosdeaddsaldo": {
+        "title": "formas de adiciona saldo",
+        "role": "modosdeaddsaldo",
+        "new": true,
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<u class='cdx-underline'>💰 Adicione saldo na STORE</u>\n\n<i>Você pode adicionar saldo na store via pix de forma automático ou por recarga manual comprando diretamente com um dos admins.</i>\n\n\n",
+        "btns": [
+            [
+                {
+                    "id": "btnformpay",
+                    "role": "btnformpay",
+                    "text": "💠 Pix automático",
+                    "callback_data": "purchase_pix"
+                },
+                {
+                    "id": "btnformpayrmanual",
+                    "role": "btnformpayrmanual",
+                    "text": "💵 Recarga manual",
+                    "callback_data": "purchase_rmanual"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "historiorecargamanual": {
+        "title": "Historico gifts",
+        "role": "historiorecargamanual",
+        "new": true,
+        "opts": [
+            "{gift} - será substituído pelo gift comprado",
+            "{valor} - será substituído pelo valor do gift",
+            "{vendedor} - será substituido pelo nome de quem crio o gift",
+            "{data} - data do uso do gift"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>🏷 GIFT: </b><i>{gift}</i>\n<b>💰 VALOR: </b><i>{valor}</i>\n<b>👤 VENDEDOR: </b><i>{vendedor}</i>\n<b>📅 DATA DA COMPRA: </b><i>{data}</i>\n\n",
+        "btns": [
+            [
+                {
+                    "id": "processpostioni",
+                    "role": "processpostioni",
+                    "text": "<<",
+                    "callback_data": "balance_alterhistorico_ant_gift_0"
+                },
+                {
+                    "id": "processpostionv",
+                    "role": "processpostionv",
+                    "text": ">>",
+                    "callback_data": "balance_alterhistorico_prox_gift_0"
+                }
+            ],
+            [
+                {
+                    "id": "baixainfosuser",
+                    "role": "baixainfosuser",
+                    "text": "📄 Baixar Historico",
+                    "callback_data": "downloaduser_gift"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "historicoPix": {
+        "title": "Historico de pix",
+        "role": "historicoPix",
+        "new": true,
+        "opts": [
+            "{id} - id do pagamento",
+            "{valor} - valor do pix",
+            "{type} - tipo da lara que recebeu",
+            "{data} - data do pagamento",
+            "{hora} - hora do pagamento"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "<b>✨ Status:</b> <i>Pago</i>\n<b>🆔 Id transação: </b><code class='inline-code'>{id}</code>\n<b> 💰 Valor: </b><code class='inline-code'>{valor}</code>\n<b>💵 Meio de pagamento:</b> <i>Pix {type}</i>\n<b>📅 Data da compra: </b>{data} {hora}\n",
+        "type_format": "html",
+        "btns": [
+            [
+                {
+                    "id": "processpostioni",
+                    "role": "processpostioni",
+                    "text": "<<",
+                    "callback_data": "balance_alterhistorico_ant_pix_0"
+                },
+                {
+                    "id": "baixainfosuser",
+                    "role": "baixainfosuser",
+                    "text": "📄 Baixar Historico",
+                    "callback_data": "downloaduser_pix"
+                },
+                {
+                    "id": "processpostionv",
+                    "role": "processpostionv",
+                    "text": ">>",
+                    "callback_data": "balance_alterhistorico_prox_pix_0"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ]
+    },
+    "conviteAfiliados": {
+        "title": "Convite do afiliados",
+        "role": "conviteAfiliados",
+        "new": true,
+        "useBtns": false,
+        "opts": [
+            "{link} - link do bot (t.me/usernamebot)"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "💰 Venha conferir os melhores cartões do telegram!\n❤ Store: {link}\n",
+        "type_format": "html",
+        "btns": []
+    },
+    "afiliadosOff": {
+        "title": "sistema de afiliados off",
+        "role": "afiliadosOff",
+        "new": true,
+        "opts": [
+            "sem opções"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "❌ <b>| </b>sistema de afiliados desativado !\n",
+        "type_format": "html",
+        "btns": [
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "menu_infos"
+                }
+            ]
+        ]
+    },
+    "selectnivelfrompais": {
+        "title": "Seleciona nivel do pais",
+        "role": "selectnivelfrompais",
+        "opts": [
+            "{nome} - será substituído pelo nome do usuário",
+            "{id} - será substituído pelo id do usuário",
+            "{pais} - pais selecionado",
+            "{total} - total de cartões em estoque com o pais selecionado",
+            "{tabela} - ira gera a tabela dos niveis",
+            "{: :nivel - :valor :} -  nivel  e valor do cartão"
+        ],
+        "format": [
+            "<b>texto</b> - <b>texto ficara em negrito</b>",
+            "<i>texto</i> - <i>texto ficara em italico</i>",
+            "<code>texto</code> - <code>texto ficara em monospace</code>",
+            "<u>texto</u> - <u>texto ficara com um underline</u>",
+            "<s>texto</s> - <s>texto ficara com um strikethrough</s>",
+            "<tg_spoiler>text</tg_spoiler> - text fica como spoiler"
+        ],
+        "msg": "🌎Pais: {pais}\n\n{tabela}\n✅ {total} Cartões disponiveis\n💳Escolha o nível:\n  {: <b>:nivel</b> - <i>:valor</i> :}  \n",
+        "btns": [
+            [
+                {
+                    "id": "btntrocapais",
+                    "role": "btntrocapais",
+                    "text": "🌎 Trocar país",
+                    "callback_data": "paies"
+                }
+            ],
+            [
+                {
+                    "id": "btnvolta",
+                    "role": "btnvolta",
+                    "text": "« volta",
+                    "callback_data": "loja"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "refunddie": {
+        "title": "Reembolso negado",
+        "role": "refunddie",
+        "format": [],
+        "ops": [],
+        "msg": "<b>✅ | cartão ainda está live !</b>\n<b>❌ | Seu reembolso foi negado !</b>\n<b>➡ | você pode ver este cartão em seu perfil !</b>\n",
+        "btns": [
+            [
+                {
+                    "id": "btnccscompradas",
+                    "role": "btnccscompradas",
+                    "text": "💳 Histórico de cc's",
+                    "callback_data": "balance_historico_cc"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "selectseachbancodb": {
+        "title": "Seleciona o tipo do cartão na busca (banco)",
+        "role": "selectseachbancodb",
+        "format": [],
+        "ops": [],
+        "msg": "<b>⚙ | Selecione o tipo de cartão que você que busca </b>\n\n<b>💳 | CC unitárias</b>\n<i>      - Cartões com dados auxiliares (não são do dono)</i>\n\n<b>💳 | CC full dados</b>\n     <i> - Cartões com dados batendo (nome ou cpf)</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "selectdbuni",
+                    "role": "selectdbuni",
+                    "text": "💳 | cc unitarias",
+                    "callback_data": "selectdbccunbank"
+                }
+            ],
+            [
+                {
+                    "id": "selectdbfull",
+                    "role": "selectdbfull",
+                    "text": "💳 | cc full dados",
+                    "callback_data": "selectdbfullbank"
+                }
+            ]
+        ],
+        "type_format": "html"
+    },
+    "selectseachbindb": {
+        "title": "Seleciona o tipo do cartão na busca (bin)",
+        "role": "selectseachbindb",
+        "format": [],
+        "ops": [],
+        "msg": "<b>⚙ | Selecione o tipo de cartão que você que busca </b>\n\n<b>💳 | CC unitárias</b>\n<i>      - Cartões com dados auxiliares (não são do dono)</i>\n\n<b>💳 | CC full dados</b>\n     <i> - Cartões com dados batendo (nome ou cpf)</i>\n",
+        "btns": [
+            [
+                {
+                    "id": "selectdbuni",
+                    "role": "selectdbuni",
+                    "text": "💳 | cc unitarias",
+                    "callback_data": "selectdbccunbin"
+                }
+            ],
+            [
+                {
+                    "id": "selectdbfull",
+                    "role": "selectdbfull",
+                    "text": "💳 | cc full dados",
+                    "callback_data": "selectdbfullbiin"
+                }
+            ]
+        ],
+        "type_format": "html"
+    }
+}
